@@ -1,0 +1,21 @@
+{
+  "name": "abdo-store",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ABDO STORE demo with Express backend and SPA frontend",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "nanoid": "^5.0.7",
+    "better-sqlite3": "^9.4.5",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2"
+  }
+}
+
+
